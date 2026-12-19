@@ -112,6 +112,10 @@ struct ModConfig
     float free_cam_mouse_sensitivity = 0.12f;
 
     bool enable_paimon_follow = false;
+
+    bool enable_volumetric_cloud = false;
+
+    bool enable_transparent_jitter = false;
 };
 
 namespace Config

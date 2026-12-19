@@ -5,6 +5,8 @@ Licensed under the AGPL-3.0 License.
 #include "Config.h"
 #include "../ResinChoices/ResinChoices.h"
 #include "../DomainMap/DomainMap.h"
+#include "../VolumetricCloud/VolumetricCloud.h"
+#include "../TransparentJitter/TransparentJitter.h"
 #include <string>
 #include <cstdio>
 #include <cstdlib>
@@ -286,5 +288,11 @@ namespace Config
         g_Config.free_cam_mouse_sensitivity = ReadFloat("FreeCamMouseSensitivity", 0.12f, file);
 
         g_Config.enable_paimon_follow = ReadInt("EnablePaimonFollow", 0, file);
+
+        g_Config.enable_volumetric_cloud = ReadInt("EnableVolumetricCloud", 0, file) != 0;
+        VolumetricCloud::SetEnabled(g_Config.enable_volumetric_cloud);
+
+        g_Config.enable_transparent_jitter = ReadInt("EnableTransparentJitter", 0, file) != 0;
+        TransparentJitter::SetEnabled(g_Config.enable_transparent_jitter);
     }
 }
