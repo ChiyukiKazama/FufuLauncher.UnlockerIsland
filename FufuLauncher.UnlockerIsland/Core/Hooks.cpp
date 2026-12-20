@@ -28,6 +28,8 @@ Licensed under the AGPL-3.0 License.
 #include "../PaimonFollow/PaimonFollow.h"
 #include "../ResinChoices/ResinChoices.h"
 #include "../DomainMap/DomainMap.h"
+#include "../VolumetricCloud/VolumetricCloud.h"
+#include "../TransparentJitter/TransparentJitter.h"
 #ifdef _M_X64
 #include "../AntiCensor/AntiCensor.h"
 #endif
@@ -695,6 +697,10 @@ bool Hooks::Init()
     PaimonFollow::Init();
 
     DomainMap::Init();
+
+    VolumetricCloud::Init();
+
+    TransparentJitter::Init();
 
     if (Config::Get().enable_low_render_scale)
         InstallGameHook("UpdateInnerTarget", Game73::UpdateInnerTarget.Resolve(),

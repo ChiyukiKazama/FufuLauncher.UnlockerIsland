@@ -164,6 +164,8 @@
         <ClInclude Include="CameraDistance\CameraDistance.h"/>
         <ClInclude Include="CameraCollision\CameraCollision.h"/>
         <ClInclude Include="PaimonFollow\PaimonFollow.h"/>
+        <ClInclude Include="VolumetricCloud\VolumetricCloud.h"/>
+        <ClInclude Include="TransparentJitter\TransparentJitter.h"/>
         <ClInclude Include="il2cpp\Il2CppArray.h"/>
         <ClInclude Include="il2cpp\Il2CppList.h"/>
         <ClInclude Include="il2cpp\Il2CppObject.h"/>
@@ -193,6 +195,8 @@
         <ClCompile Include="CameraDistance\CameraDistance.cpp"/>
         <ClCompile Include="CameraCollision\CameraCollision.cpp"/>
         <ClCompile Include="PaimonFollow\PaimonFollow.cpp"/>
+        <ClCompile Include="VolumetricCloud\VolumetricCloud.cpp"/>
+        <ClCompile Include="TransparentJitter\TransparentJitter.cpp"/>
     </ItemGroup>
     <ItemGroup>
         <Content Include="MinHook\libMinHook.x64.lib"/>
